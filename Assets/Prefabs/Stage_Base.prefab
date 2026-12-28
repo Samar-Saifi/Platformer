@@ -641,3 +641,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c6b2ed13fa50ca3eca7ae85f471dc460, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  rotationSpeed: 50
+  maxTiltAngle: 25
