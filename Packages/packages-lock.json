@@ -58,13 +58,7 @@
       "version": "2.0.29",
       "depth": 0,
       "source": "registry",
-<<<<<<< HEAD
       "dependencies": {},
-=======
-      "dependencies": {
-        "com.unity.test-framework": "1.1.33"
-      },
->>>>>>> 0e84950dad4182a3e2d38dff7abd4fa9963cbbf0
       "url": "https://packages.unity.com"
     },
     "com.unity.inputsystem": {
@@ -123,7 +117,6 @@
       "dependencies": {
         "com.unity.render-pipelines.core": "17.7.0"
       }
-<<<<<<< HEAD
     },
     "com.unity.sdk.linux-x86_64": {
       "version": "1.1.1",
@@ -133,8 +126,6 @@
         "com.unity.sysroot.base": "1.1.1"
       },
       "url": "https://packages.unity.com"
-=======
->>>>>>> 0e84950dad4182a3e2d38dff7abd4fa9963cbbf0
     },
     "com.unity.searcher": {
       "version": "4.9.5",
@@ -338,11 +329,7 @@
     },
     "com.unity.modules.physicscore2d": {
       "version": "1.0.0",
-<<<<<<< HEAD
       "depth": 0,
-=======
-      "depth": 1,
->>>>>>> 0e84950dad4182a3e2d38dff7abd4fa9963cbbf0
       "source": "builtin",
       "dependencies": {}
     },

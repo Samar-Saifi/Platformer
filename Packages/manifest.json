@@ -1,10 +1,9 @@
 {
   "dependencies": {
-<<<<<<< HEAD
+
     "com.unity.ai.navigation": "2.0.17",
-=======
-    "com.unity.ai.navigation": "2.0.13",
->>>>>>> 0e84950dad4182a3e2d38dff7abd4fa9963cbbf0
+
+
     "com.unity.collab-proxy": "2.15.0",
     "com.unity.ide.rider": "3.0.39",
     "com.unity.ide.visualstudio": "2.0.29",
